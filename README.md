@@ -63,4 +63,6 @@ The diagram shows that upon login, the children as users of the application will
 
 - The emergency message button serves the purpose of letting the child send an emergency message to the parent in the case when something important needs to be communicated. For example, the child may be feeling quite ill and can send an emergency message to the parent asking him/her what to do in the case. The parent can then quickly guide the child. 
 
-The appointment reminder is not exactly an UX object, but it also serves to remind someone in the household of something important upcoming as the element is always displayed in the main content page of the user.
+The appointment reminder is not exactly a user interaction object, but it also serves to remind someone in the household of something important upcoming as the element is always displayed in the main content page of the user. 
+
+Project wireframes:
