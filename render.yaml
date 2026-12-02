@@ -7,7 +7,7 @@ services:
     buildCommand: |
       pip install -r requirements.txt
       python manage.py collectstatic --no-input
-    startCommand: "python3 -m gunicorn choreboards.asgi:application -k uvicorn.workers.UvicornWorker"
+    startCommand: gunicorn choreboards.wsgi:application
     envVars:
       - key: DATABASE_URL
         fromDatabase:
