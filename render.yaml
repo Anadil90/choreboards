@@ -1,8 +1,3 @@
-databases:
-  - name: choreboards
-    plan: free
-    databaseName:
-    user:
 
 services:
   - type: web
@@ -12,11 +7,11 @@ services:
     buildCommand: |
       pip install -r requirements.txt
       python manage.py collectstatic --no-input
-    startCommand: "python -m gunicorn choreboards.asgi:application -k uvicorn.workers.UvicornWorker"
+    startCommand: "gunicorn choreboards.wsgi:application"
     envVars:
       - key: DATABASE_URL
         fromDatabase:
-          name: 
+          name: neondb_owner
           property: connectionString
       - key: SECRET_KEY
         generateValue: true
