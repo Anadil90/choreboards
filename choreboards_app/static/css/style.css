@@ -1,0 +1,117 @@
+/*Select every element and the elements vefore and after the pseudo element*/
+* RESET DEFAULT STYLES*/
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+} 
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 2rem;
+
+    background-image: url("../images/choreboards_landing.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero__content {
+    max-width: 900px;
+
+    padding: 3rem;
+
+    text-align: center;
+
+    background-color: rgba(0, 0, 0, 0.55);
+
+    border-radius: 20px;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.4);
+
+    backdrop-filter: blur(4px);
+}
+
+.hero__title {
+    margin-bottom: 1.5rem;
+
+    color: #ffffff;
+
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+
+    line-height: 1.2;
+
+    font-weight: 800;
+}
+
+.hero__subtitle {
+    margin-bottom: 1.5rem;
+
+    color: #ffd166;
+
+    font-size: clamp(1.2rem, 2vw, 1.7rem);
+
+    font-weight: 600;
+}
+
+.hero__description {
+    margin-bottom: 2.5rem;
+
+    color: #f1f5f9;
+
+    font-size: 1.2rem;
+
+    line-height: 1.8;
+}
+
+.hero__button {
+    display: inline-block;
+
+    padding: 1rem 3rem;
+
+    background-color: #06b6d4;
+
+    color: #ffffff;
+
+    font-size: 1.3rem;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    border-radius: 12px;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.hero__button:hover {
+    background-color: #0891b2;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 25px rgba(6, 182, 212, 0.4);
+}
+
+.hero__button:active {
+    transform: translateY(0);
+}

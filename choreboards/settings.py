@@ -13,13 +13,10 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 
-# Quick-start development settings - unsuitable for production
-# See https://docs.djangoproject.com/en/4.2/howto/deployment/checklist/
-
-# SECURITY WARNING: keep the secret key used in production secret!
+# secret key used in production remains secret!
 SECRET_KEY = 'django-insecure-ee#t-(d)6vf%+d*lgasvgxmptdj-m=j-+^o0p!6c5pcd$m4=wz'
 
-DEBUG = False
+DEBUG = True
 
 ALLOWED_HOSTS = ['*']
 
@@ -33,7 +30,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'choreboards',
+    'choreboards_app',
 ]
 
 MIDDLEWARE = [
@@ -51,7 +48,7 @@ ROOT_URLCONF = 'choreboards.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [BASE_DIR / "templates"],  # Base directory for the templates
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [

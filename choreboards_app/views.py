@@ -4,5 +4,5 @@ from django.http import HttpResponse
 # App views
 
 #index view
-def index(request):
-    return HttpResponse("Welcome to choreboards")
+def home(request):
+    return render(request, "home.html")
