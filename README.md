@@ -24,19 +24,26 @@ The interface elements that the user sees will depend upon the type of user bein
 
 ## Project typography choices:
 The typography for Choreboards has been selected to support readability of the text content of the application. The font family of inter, along with the fallback of Segoe UI has been chosen for the project as evident here: font-family: "Inter", "Segoe UI", Arial, sans-serif;
+The font family of "Inter" forms the typography choice for the choreboards main content page, as it is thought that the readability of the text greatly impact the user experience process.
 
-Since Choreboards functions as a real-time household task board, users must be able to scan information quickly and understand task-related content with minimal cognitive effort. Research on digital typography consistently recommends clear, highly legible sans-serif typefaces and strong visual hierarchy for interfaces that prioritize usability and rapid information consumption as Jakob nielsen puts it in his article here: [Legibility, Readability, and Comprehension: Making Users Read Your Words](https://www.nngroup.com/articles/legibility-readability-comprehension/)
+The font family of "Segoe UI" was initially chosen for the landing page text, as it seems to made more of an impact towards grabbing the user's attention, and greatly contrasted and blended in with the overlay for the text on the page. But however, upon further reading, it became evident that this very nice looking font is a Microsoft proprietory font meant licensed to be used only for Microsoft products, and therefore is not permissable to be used for web projects. This became clear after going through this article by Salman Hossain Saif: (Here is Everything About Segoe UI Font Licensing)[https://blog.saif71.com/segoe-ui-font-licensing/]. Is was noted that using "Sergoe UI" as a fallback for a css font family is permissable, as it only specifies the browser to use the fonts is it available on the end-user's device, as evident through this source: (Font license audit)[https://www.reddit.com/r/webdev/comments/1ve6krv/font_license_audit/]
 
-The font of inter was chosen for the project as it is a modern sans-serif typeface designed specifically for digital interfaces. Sans-serif fonts generally offer strong readability on screens and are recommended for user interfaces that contain significant amounts of interactive content. According to Material Design, body text should use typefaces optimized for readability at smaller sizes and during extended reading sessions: [Typography: Use typography to make content readable and beautiful](https://m3.material.io/styles/typography/applying-type)
+The font family css property snippet along with the fallback previously used is given here: font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; 
 
-Additionally, typography research highlights the importance of legibility and character distinction when users need to process information quickly, making Inter highly suitable for task titles, labels, buttons, and status indicators according to Raechel Krause in her article here: [The Dos and Don’ts of Pairing Typefaces](https://www.nngroup.com/articles/pairing-typefaces/)
+Owing to the ultimately evident licensing limitation of the font family "Sergoe UI", the font-family of "Inter" has been chosen to be the global font across all pages.
 
-Research and accessibility guidance indicate that body text should generally be at least 16px and have sufficient spacing to improve readability and reduce cognitive effort. Source: [Accessible Typography](https://www.humanstandards.org/code-design-tokens/accessible-typography/)
+Since Choreboards functions as a real-time household task board, users must be able to scan information quickly and understand task-related content with minimal cognitive effort. Research on digital typography consistently recommends clear, highly legible sans-serif typefaces and strong visual hierarchy for interfaces that prioritize usability and rapid information consumption as Jakob nielsen puts it in his article here: (Legibility, Readability, and Comprehension: Making Users Read Your Words)[https://www.nngroup.com/articles/legibility-readability-comprehension/]
+
+The font of inter was chosen for the project as it is a modern sans-serif typeface designed specifically for digital interfaces. Sans-serif fonts generally offer strong readability on screens and are recommended for user interfaces that contain significant amounts of interactive content. According to Material Design, body text should use typefaces optimized for readability at smaller sizes and during extended reading sessions: (Typography: Use typography to make content readable and beautiful)[https://m3.material.io/styles/typography/applying-type]
+
+Additionally, typography research highlights the importance of legibility and character distinction when users need to process information quickly, making Inter highly suitable for task titles, labels, buttons, and status indicators according to Raechel Krause in her article here: (The Dos and Don’ts of Pairing Typefaces)[https://www.nngroup.com/articles/pairing-typefaces/]
+
+Research and accessibility guidance indicate that body text should generally be at least 16px and have sufficient spacing to improve readability and reduce cognitive effort. Source: (Accessible Typography)[https://www.humanstandards.org/code-design-tokens/accessible-typography/]
 
 ## UX flow of project:
-The choreboards project uses a splendid approach to designing the user experience and information architecture called the Object Oriented User Experience(OOUX). OOUX helps to organize the user experience flow by lining up things with how the user would tend to think regarding the UX elements. This was made evident by reading the Source: [The benefits of OOUX(Object-Oriented UX)]("https://rikwilliams.net/articles/benefits-ooux/")
+The choreboards project uses a splendid approach to designing the user experience and information architecture called the Object Oriented User Experience(OOUX). OOUX helps to organize the user experience flow by lining up things with how the user would tend to think regarding the UX elements. This was made evident by reading the Source: (The benefits of OOUX(Object-Oriented UX))["https://rikwilliams.net/articles/benefits-ooux/"]
 
-Object Oriented User Experience (OOUX) is philosphical design model which respects the fact that people tend to model the world after objects. It simply makes sense of mess by prioritising user needs and business goals into a system of intereacting objects that is scalable and user-centered. The definition for this concept has been referenced from the source ![The benefits of OOUX(Object-Oriented UX)]("https://rikwilliams.net/articles/benefits-ooux/"). The OOUX principle stems from the original ORCA(Objects -Relationships -CTAs -Attributes) process conceptualized in 2012 by Sophia Prater in her original article [Object-Oriented UX]("https://alistapart.com/article/object-oriented-ux/"). 
+Object Oriented User Experience (OOUX) is philosphical design model which respects the fact that people tend to model the world after objects. It simply makes sense of mess by prioritising user needs and business goals into a system of intereacting objects that is scalable and user-centered. The definition for this concept has been referenced from the source (The benefits of OOUX(Object-Oriented UX))["https://rikwilliams.net/articlesbenefits-ooux"]. The OOUX principle stems from the original ORCA(Objects -Relationships -CTAs -Attributes) process conceptualized in 2012 by Sophia Prater in her original article (Object-Oriented UX)["https://alistapart.com/article/object-oriented-ux/"]. 
 
 The OOUX principle is based aorund the ORCA process, which is concerned with the following:
 - Objects - The tangible things that remain in the user's mental model of the system.
@@ -44,7 +51,7 @@ The OOUX principle is based aorund the ORCA process, which is concerned with the
 - Calls-to-Action - What the user can do with the object.
 - The content/metadata which builds object instances.
 
-One important tidbit of the OOUX principle is that it is ineffective in deriving designs for pages that tend to be unique and require bespoke design like the landing page or the contact page as found in the source: [The benefits of OOUX(Object-Oriented UX)]("https://rikwilliams.net/articles/benefits-ooux/"). This means that the landing page and the contact page of choreboards is to have bespoke wireframes to lay out the design of the pages. It seems also, that the about page and the help page is of a similar structure which needs individual wireframe designs. The only page that consists of interactive objects therefore is the main content page where the user interacts with the taskboard. 
+One important tidbit of the OOUX principle is that it is ineffective in deriving designs for pages that tend to be unique and require bespoke design like the landing page or the contact page as found in the source: (The benefits of OOUX(Object-Oriented UX))["https://rikwilliams.net/articles/benefits-ooux/"]. This means that the landing page and the contact page of choreboards is to have bespoke wireframes to lay out the design of the pages. It seems also, that the about page and the help page is of a similar structure which needs individual wireframe designs. The only page that consists of interactive objects therefore is the main content page where the user interacts with the taskboard. 
 
 The main priciple of OOUX design is to lay out the interacting objects of the application and the value they have to the business before even drawing up a wireframe. So therefore, the core idea again, is to abstract away the complexity of the user interactions into simple objects that identify the action to be performed. 
 
@@ -77,3 +84,21 @@ The diagram shows that upon login, the children as users of the application will
 The appointment reminder serves to remind someone in the household of something important upcoming as the element is always displayed in the main content page of the user. 
 
 Project wireframes:
+
+Choreboards landing page wireframe:
+![Choreboards landing page wireframe](./wireframes/choreboards_landing%20_wireframe.png)
+
+Choreboards signup page wireframe for parents:
+![Choreboards signup page wireframe parent](./wireframes/choreboards_signup_parent.png)
+
+Choreboards signup page wireframe for children:
+![Choreboards signup page wireframe children](./wireframes/choreboards_signup_childen.png)
+
+Choreboards login wireframe:
+![Choreboards login page wireframe](./wireframes/login.png)
+
+Choreboard element main page wireframe for children:
+![Choreboards main choreboard element page children](./wireframes/choreboard_children_wireframe.png)
+
+Choreboard element main page wireframe for parent:
+![Choreboards main page wireframe parent](./wireframes/choreboard_parent_wireframe.png)
