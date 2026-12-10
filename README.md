@@ -23,6 +23,8 @@ The interface elements that the user sees will depend upon the type of user bein
 - Children as users of the apllication can tick through the choreboard and mark it as complete. They do not have create, update or delete permissions for the choreboard list. They have CRUD permissions to send an emergency message to the parent, and to create, read, update, and delete the items on the list of household items. 
 
 ## Project typography choices:
+
+### Font selection:
 The typography for Choreboards has been selected to support readability of the text content of the application. The font family of inter, along with the fallback of Segoe UI has been chosen for the project as evident here: font-family: "Inter", "Segoe UI", Arial, sans-serif;
 The font family of "Inter" forms the typography choice for the choreboards main content page, as it is thought that the readability of the text greatly impact the user experience process.
 
@@ -39,6 +41,12 @@ The font of inter was chosen for the project as it is a modern sans-serif typefa
 Additionally, typography research highlights the importance of legibility and character distinction when users need to process information quickly, making Inter highly suitable for task titles, labels, buttons, and status indicators according to Raechel Krause in her article here: (The Dos and Don’ts of Pairing Typefaces)[https://www.nngroup.com/articles/pairing-typefaces/]
 
 Research and accessibility guidance indicate that body text should generally be at least 16px and have sufficient spacing to improve readability and reduce cognitive effort. Source: (Accessible Typography)[https://www.humanstandards.org/code-design-tokens/accessible-typography/]
+
+### Background color and text color:
+For choreboards, the background color of medium aquamarine #a6d5be seems most suitable and stands out in terms of providing a light, but yet deep enough contrast with the other visual elements, such as the sections and text on the page. The color hex code has been sourced from (Task management application app development design colors palette)[https://colorswall.com/palette/143851]. This hex code was stumbled upon while searching for a color scheme for a task management application. This background color, paired with black text cotrasts best with the background as evident from this source here: (MediumAquaMarine color)[https://atmos.style/color-picker/mediumaquamarine]. However, it seems that dark slate grey #2F4F4F can provide a softer tone to the text against the background color. This is an individual observation and thought, meant to be applied towards pages with text primarily, such as the about page. But, it seems so that this color scheme pair can work pretty well to provide a nice and refreshing constrast with the other elements on a page, and therefore has been chosen to represent the background and the text. 
+
+### Navbar and footer background:
+For the navbar of choreboards, the background color of light slate grey #778899 was chosen to contrast against the medium aqaumarine #a6d5be page background color. As a contrast to the grey navbar, a white text color #FFFFFF best works to make the nav links clear and easy to see. 
 
 ## UX flow of project:
 The choreboards project uses a splendid approach to designing the user experience and information architecture called the Object Oriented User Experience(OOUX). OOUX helps to organize the user experience flow by lining up things with how the user would tend to think regarding the UX elements. This was made evident by reading the Source: (The benefits of OOUX(Object-Oriented UX))["https://rikwilliams.net/articles/benefits-ooux/"]
