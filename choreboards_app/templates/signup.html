@@ -1,0 +1,72 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <link rel="stylesheet" href="{% static 'css/signup.css' %}">
+</head>
+<body>
+
+    <main class="signup-page">
+        <section class="signup-card">
+
+            <div class="card-header">
+                <h1>Create your account</h1>
+                <button class="close-btn" aria-label="Close">x</button>
+            </div>
+
+            <div class="card-body">
+
+                <p class="signup-text">
+                    Sign up to Choreboards and start organizing your household
+                </p>
+
+                <form class="signup-form">
+
+                    <input
+                        type="text"
+                        name="first_name"
+                        placeholder="First name"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        name="last_name"
+                        placeholder="Last name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Email address"
+                        required
+                    >
+
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Create a password"
+                        required
+                    >
+
+                    <button type="submit" class="signup-btn">
+                        Create account
+                    </button>
+
+                </form>
+
+                <a href="login.html" class="login-link">
+                    Already have an account? Sign in
+                </a>
+
+            </div>
+
+        </section>
+    </main>
+
+</body>
+</html>

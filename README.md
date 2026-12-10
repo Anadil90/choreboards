@@ -46,7 +46,7 @@ Research and accessibility guidance indicate that body text should generally be 
 For choreboards, the background color of medium aquamarine #a6d5be seems most suitable and stands out in terms of providing a light, but yet deep enough contrast with the other visual elements, such as the sections and text on the page. The color hex code has been sourced from (Task management application app development design colors palette)[https://colorswall.com/palette/143851]. This hex code was stumbled upon while searching for a color scheme for a task management application. This background color, paired with black text cotrasts best with the background as evident from this source here: (MediumAquaMarine color)[https://atmos.style/color-picker/mediumaquamarine]. However, it seems that dark slate grey #2F4F4F can provide a softer tone to the text against the background color. This is an individual observation and thought, meant to be applied towards pages with text primarily, such as the about page. But, it seems so that this color scheme pair can work pretty well to provide a nice and refreshing constrast with the other elements on a page, and therefore has been chosen to represent the background and the text. 
 
 ### Navbar and footer background:
-For the navbar of choreboards, the background color of light slate grey #778899 was chosen to contrast against the medium aqaumarine #a6d5be page background color. As a contrast to the grey navbar, a white text color #FFFFFF best works to make the nav links clear and easy to see. 
+For the navbar of choreboards, the background color of light slate grey #778899 was chosen to contrast against the medium aqaumarine #a6d5be page background color. As a contrast to the grey navbar, a white text color #FFFFFF works best to make the nav links clear and easy to see. 
 
 ## UX flow of project:
 The choreboards project uses a splendid approach to designing the user experience and information architecture called the Object Oriented User Experience(OOUX). OOUX helps to organize the user experience flow by lining up things with how the user would tend to think regarding the UX elements. This was made evident by reading the Source: (The benefits of OOUX(Object-Oriented UX))["https://rikwilliams.net/articles/benefits-ooux/"]
@@ -83,7 +83,7 @@ The diagram shows that the parent upon logging in to the application is exposed 
 The user objects for children as users are outlined in the diagram below:
 ![Choreboards children UX objects](./user_flow_diagrams/choreboards_children_ux_elements.png)
 
-The diagram shows that upon login, the children as users of the application will see the choreboards list, the household items list, and the emergency message button elements. And just like the parent UX objects, the children will also see a help link object that takes them to the help page. All of the objects have a relation with the help link object, as for each object there is a help link that aims to help the user understand the use of the feature. The children as users of the application can tick off each item in the choreboard and then press the complete button to mark the list as complete. When a choreboard list is complete, a bootastrap alert element pops up, informing the child of the task completion. Upon refreshing the page, the alert dissapears and a text shows up stating that there are no more tasks left to do. 
+The diagram shows that upon login, the children as users of the application will see the choreboards list, the household items list, and the emergency message button elements. And just like the parent UX objects, the children will also see a help link object that takes them to the help page. All of the objects have a relation with the help link object, as for each object there is a help link that aims to help the user understand the use of the feature. The children as users of the application can tick off each item in the choreboard and then press the complete button to mark the list as complete. When a choreboard list is complete, a bootastrap alert element pops up, informing the child of the task completion. Upon refreshing the page, the alert disappears and a text shows up stating that there are no more tasks left to do. 
 
 - The household items list allows the child to input the list of items that are running low in the household, so that they can be fetched later. The parent sees the list updated immediately when the child clicks on the submit button to submit the list. The items in the list can also be edited, or deleted by the child. 
 
@@ -94,7 +94,7 @@ The appointment reminder serves to remind someone in the household of something 
 Project wireframes:
 
 Choreboards landing page wireframe:
-![Choreboards landing page wireframe](./wireframes/choreboards_landing%20_wireframe.png)
+![Choreboards landing page wireframe](./wireframes/choreboards_landing.png)
 
 Choreboards signup page wireframe for parents:
 ![Choreboards signup page wireframe parent](./wireframes/choreboards_signup_parent.png)

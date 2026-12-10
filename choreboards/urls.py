@@ -3,9 +3,9 @@ URL configuration for choreboards project.
 """
 from django.contrib import admin
 from django.urls import path, include
-from choreboards_app import views as index_views  # Import the index views
+from choreboards_app import views as app_views  # Import the index views
 
 urlpatterns = [
-    path('', index_views.home, name='home'),
-    path('admin/', admin.site.urls),
+    path('', app_views.home, name='home'),
+    path('signup/', app_views.signup, name='signup')
 ]
