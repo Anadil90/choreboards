@@ -46,6 +46,11 @@ body {
 
 .navbar {
     width: 100%;
+    background-color: #778899;
+}
+
+.navbar-brand, .nav-link{
+    color: #FFFFFF;
 }
 
 
@@ -75,8 +80,12 @@ body {
 }
 
 .footer__links {
-    color: #ffff;
+    color: #FFFFFF;
     margin: 0 10px;
+}
+
+.footer__links:hover {
+    color: #000
 }
 
 .footer__container a:hover {
