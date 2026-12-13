@@ -30,7 +30,7 @@ The font family of "Inter" forms the typography choice for the choreboards main 
 
 The font family of "Segoe UI" was initially chosen for the landing page text, as it seems to made more of an impact towards grabbing the user's attention, and greatly contrasted and blended in with the overlay for the text on the page. But however, upon further reading, it became evident that this very nice looking font is a Microsoft proprietory font meant licensed to be used only for Microsoft products, and therefore is not permissable to be used for web projects. This became clear after going through this article by Salman Hossain Saif: (Here is Everything About Segoe UI Font Licensing)[https://blog.saif71.com/segoe-ui-font-licensing/]. Is was noted that using "Sergoe UI" as a fallback for a css font family is permissable, as it only specifies the browser to use the fonts is it available on the end-user's device, as evident through this source: (Font license audit)[https://www.reddit.com/r/webdev/comments/1ve6krv/font_license_audit/]
 
-The font family css property snippet along with the fallback previously used is given here: font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; 
+The font family css property snippet along with the fallback previously used is given here: font-family: "Sergoe UI", Tahoma, Geneva, Verdana, sans-serif; 
 
 Owing to the ultimately evident licensing limitation of the font family "Sergoe UI", the font-family of "Inter" has been chosen to be the global font across all pages.
 

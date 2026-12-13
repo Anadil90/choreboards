@@ -1,15 +1,11 @@
+{% extends "base.html" %}
 {% load static %}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Create Account</title>
-    <link rel="stylesheet" href="{% static 'css/signup.css' %}">
-</head>
-<body>
+{% block styles %}
+<link rel="stylesheet" href="{% static 'css/signup.css' %}">
+{% endblock %}
 
-    <main class="signup-page">
+{% block content %}
+    <main class="signup-container">
         <section class="signup-card">
 
             <div class="card-header">
@@ -22,8 +18,8 @@
                     Sign up to Choreboards and start organizing your household
                 </p>
 
-                <form class="signup-form">
-
+                <form action="" class="signup-form" method="POST">
+                    {% csrf_token %}
                     <input
                         type="text"
                         name="first_name"
@@ -66,6 +62,4 @@
 
         </section>
     </main>
-
-</body>
-</html>
+{% endblock %}
