@@ -2,7 +2,7 @@
    LOGIN PAGE
 ========================== */
 
-.login-page {
+.login-container {
     display: flex;
     justify-content: center;
     align-items: flex-start;

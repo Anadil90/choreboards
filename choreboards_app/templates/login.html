@@ -4,7 +4,7 @@
 {% block title %}Login | Choreboards{% endblock %}
 
 {% block content %}
-<div class="login-page">
+<div class="login-container">
 
     <div class="login-card">
 
@@ -19,6 +19,12 @@
             novalidate
         >
             {% csrf_token %}
+
+            {% if error %}
+            <div class="alert alert-danger">
+                {{ error }}
+            </div>
+            {% endif %}
 
             <div class="form-group">
                 <label for="username">Username</label>
@@ -56,4 +62,5 @@
         </form>
 
     </div>
+</div>
 {% endblock %}

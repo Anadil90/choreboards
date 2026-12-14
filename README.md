@@ -167,11 +167,3 @@ The relationships above can be seen as outlined on the Entity Relationship Diagr
 
 The ERD has been placed inside the wireframes folder instead of creating a seperate folder for just one diagram. 
 
-Manual Tests:
-## Responsive design
-1. Expected - All nav links on the footer and header take the user to the correct page corresponds to what the link is. 
-   Actual result - 
-   Tests performed - 
-   Fixes applied - 
-
-2. Expected - Elements and content resize according to the screen width of the device with which the user accesses the website
