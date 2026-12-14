@@ -110,3 +110,68 @@ Choreboard element main page wireframe for children:
 
 Choreboard element main page wireframe for parent:
 ![Choreboards main page wireframe parent](./wireframes/choreboard_parent_wireframe.png)
+
+## Choreboards Entity Relationship Diagram (ERD):
+Entity Relationships
+
+USER > CHOREBOARD
+
+A choreboard is created by one parent.
+One parent can create many choreboards. However, only one active choreboard can be assigned at one time. This means that after the child has marked and the choreboard as completed by clicking on the finished button, only then can the parent create a new active choreboard.
+
+Relationship: USER  
+Type: 1 user to many choreboards
+
+CHOREBOARD > TASK
+One choreboard contains many tasks.
+Each task belongs to one choreboard.
+
+Relationship: CHOREBOARD 
+Type: 1 choreboard to many Tasks
+
+TASK > USER (Children)
+
+A task may be completed by different children over time.
+
+To avoid many to many relationship issues, the following junction table has been formulated.
+
+TASK_COMPLETION:
+
+Relationship:
+
+One child can complete many tasks.
+One task can have completion records.
+
+USER (Child) has a 1 to many relation with TASK_COMPLETION
+
+TASK has a 1 to many relation with TASK_COMPLETION
+
+USER > APPOINTMENT
+Parent creates appointments/reminders.
+Household members view them.
+
+USER (Parent) has a 1 to many relation with APPOINTMENT
+
+USER > HOUSEHOLD_ITEM
+Parent manages shopping/needed items list.
+
+USER (Parent) has a 1 to many relation with HOUSEHOLD_ITEM
+
+USER > ALERT
+Parent creates important alert messages.
+
+USER (Parent) has a 1 to many relation with ALERT
+
+The relationships above can be seen as outlined on the Entity Relationship Diagram below:
+![Entity Relationship Diagram for Choreboards](./wireframes/ERD_choreboard_users.png)
+
+The ERD has been placed inside the wireframes folder instead of creating a seperate folder for just one diagram. 
+
+Manual Tests:
+## Responsive design
+1. Expected - All nav links on the footer and header take the user to the correct page corresponds to what the link is. 
+   Actual result - 
+   Tests performed - 
+   Fixes applied - 
+
+2. Expected - Elements and content resize according to the screen width of the device with which the user accesses the website
