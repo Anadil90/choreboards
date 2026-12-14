@@ -18,16 +18,18 @@
                     Sign up to Choreboards and start organizing your household
                 </p>
 
-                <form action="" class="signup-form" method="POST">
+                <form action="{% url 'signup'}" class="signup-form" method="POST" id="signup-form">
                     {% csrf_token %}
                     <input
+                        class="form-group"
                         type="text"
                         name="first_name"
                         placeholder="First name"
                         required
                     >
-
+                    <small class="error-message"></small>
                     <input
+                        class="form-group"
                         type="text"
                         name="last_name"
                         placeholder="Last name"
@@ -35,19 +37,28 @@
                     >
 
                     <input
+                        class="form-group"
+                        type="text"
+                        name="username"
+                        placeholder="Username"
+                    >
+                    <small class="error-message"></small>
+                    <input
+                        class="form-group"
                         type="email"
                         name="email"
                         placeholder="Email address"
                         required
                     >
-
+                    <small class="error-message"></small>
                     <input
+                        class="form-group"
                         type="password"
                         name="password"
                         placeholder="Create a password"
                         required
                     >
-
+                    <small class="error-message"></small>
                     <button type="submit" class="signup-btn">
                         Create account
                     </button>
@@ -62,4 +73,8 @@
 
         </section>
     </main>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'js/forms.js' %}"></script>
 {% endblock %}

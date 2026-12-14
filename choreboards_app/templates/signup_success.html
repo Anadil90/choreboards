@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container text-center mt-5">
+    <div class="alert alert-success">
+        <h2>Account Created Successfully</h2>
+        <p>Welcome to Choreboards.</p>
+        <p>You can now log in to your account.</p>
+
+        <a href="{% url 'login' %}" class="btn btn-success">
+            Login
+        </a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,140 @@
+/* ==========================
+   LOGIN PAGE
+========================== */
+
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: calc(100vh - 80px);
+    padding: 4rem 1rem;
+}
+
+/* ==========================
+   LOGIN CARD
+========================== */
+
+.login-card {
+    width: 100%;
+    max-width: 520px;
+    background-color: #ffffff;
+    border: 2px solid #cfd6dd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.login-card__header {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 2px solid #cfd6dd;
+}
+
+.login-card__header h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 500;
+    color: #222;
+}
+
+/* ==========================
+   FORM
+========================== */
+
+.login-form {
+    padding: 2.5rem 2.5rem 3rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: .5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-control {
+    width: 100%;
+    height: 60px;
+    padding: 0 1rem;
+    border: 2px solid #b7bec8;
+    border-radius: 0;
+    font-size: 1.2rem;
+    transition: border-color 0.2s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #4c84ff;
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.login-btn {
+    width: 100%;
+    height: 60px;
+    margin-top: 1rem;
+
+    border: 2px solid #4c84ff;
+    border-radius: 18px;
+
+    background-color: #59c55a;
+    color: #000;
+
+    font-size: 1.6rem;
+    font-weight: 500;
+    cursor: pointer;
+
+    transition: all .2s ease;
+}
+
+.login-btn:hover {
+    background-color: #48b849;
+}
+
+.login-btn:active {
+    transform: scale(0.98);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.login-footer {
+    text-align: center;
+    margin-top: 1.5rem;
+    margin-bottom: 0;
+}
+
+.login-footer a {
+    color: forestgreen;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 576px) {
+
+    .login-card__header h1 {
+        font-size: 1.5rem;
+    }
+
+    .login-form {
+        padding: 1.5rem;
+    }
+
+    .login-btn {
+        font-size: 1.3rem;
+    }
+}
